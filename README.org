@@ -4,6 +4,6 @@ This library implements the concept of a "memory region" along with several usef
 
 |---------+----------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/memory-regions.git |
-| commit  | 9bdbc67                                            |
+| commit  | 1fd272c                                            |
 | systems | memory-regions                                     |
 |---------+----------------------------------------------------| 
